@@ -7,7 +7,7 @@ Ironhack Data Analytics final project, November 2026. **2nd place** among all th
 | | |
 |---|---|
 | **Live app** | [jobfitcheck.streamlit.app](https://jobfitcheck.streamlit.app/) |
-| **Power BI report** | [download JobMarket.pbix](https://github.com/pietroguido90-design/jobfitcheck/releases/latest/download/JobMarket.pbix) (Power BI Desktop, free) |
+| **Power BI report** | [download JobMarket.pbix](https://github.com/pietrog-DA/jobfitcheck/releases/latest/download/JobMarket.pbix) (Power BI Desktop, free) |
 
 ![JobFitCheck Welcome page](images/01_welcome.png)
 
@@ -86,4 +86,4 @@ The source code is kept in a private repository. **It is available on request**:
 
 ---
 
-© 2026 pietroguido90-design. All rights reserved. See [LICENSE](LICENSE).
+© 2026 Simonpietro Guido (pietrog-DA). All rights reserved. See [LICENSE](LICENSE).
